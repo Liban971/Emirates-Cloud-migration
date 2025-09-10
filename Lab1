@@ -1,0 +1,93 @@
+# Cloud Migration Plan – Emirates Group
+
+# 1. What are the company's motivators of migration to the cloud?
+
+- Employee-Centric Collaboration & Accessibility: Empower a global workforce with secure digital tools, especially during COVID-19.
+- Digital Workplace Evolution: Microsoft Cloud (Azure, M365, Power Platform) enables a flexible and secure workplace.
+- Rapid Response & Agility: Ability to trial and roll out new features quickly.
+- Security & Compliance: Tools like Azure AD Conditional Access, MFA, and Cloud Application Security protect data.
+- Operational Resilience: Microsoft Cloud allowed uninterrupted operations during COVID-19.
+
+## 2. What questions will you ask to understand more about the company infrastructure?
+
+- What on-premises systems (ERP, legacy apps, authentication) are in use?
+- Are there private data centers or server farms supporting core operations?
+- What collaboration tools are currently deployed?
+- How are authentication, access control, and device management handled?
+- What DR and backup systems exist?
+- What cloud skills exist in-house?
+
+## 3. Produce a RACI matrix for the migration stakeholders
+## RACI Matrix – Emirates Group Cloud Migration
+
+| Stakeholder                        | Responsible (R) | Accountable (A) | Consulted (C) | Informed (I) |
+|------------------------------------|-----------------|-----------------|---------------|--------------|
+| Group CIO / Digital Workplace Head |                 | ✔️              |               | ✔️            |
+| Cloud Migration Lead / Architect   | ✔️              |                 |               |              |
+| IT Operations / Infrastructure     | ✔️              |                 | ✔️            |              |
+| Cybersecurity / Compliance Officer |                 |                 | ✔️            | ✔️            |
+| Business Unit Managers             |                 |                 | ✔️            | ✔️            |
+| Digital Workplace Champions        | ✔️              |                 |               | ✔️            |
+| Microsoft / Implementation Partner | ✔️              |                 | ✔️            | ✔️            |
+| End Users                          |                 |                 |               | ✔️            |
+
+## 4. Describe the most likely migration approach that will suit the chosen company.
+
+## Most Likely Migration Approach – Emirates Group
+
+### 1. Hybrid Cloud Enablement (Initial Phase)
+- Critical enterprise systems (ERP, aviation operations, reservations) remain on-premises initially.  
+- Collaboration, communication, and productivity tools move to the Microsoft Cloud.  
+- Identity and security migrate first (Azure AD, Conditional Access, MFA) to establish a secure foundation.  
+
+---
+
+### 2. Phased Digital Workplace Migration
+**Phase 1: Lift-and-Shift Core Productivity Tools**  
+- Migrate email, calendars, and messaging to Microsoft 365 (Exchange Online, Teams).  
+- Improves collaboration across the global workforce with minimal disruption.  
+
+**Phase 2: Replatform Collaboration & Data**  
+- Move file storage, intranet, and analytics to SharePoint, OneDrive, and Power BI.  
+- Use Power Platform for low-code business apps to support agility.  
+
+**Phase 3: Modernization & Optimization**  
+- Introduce Cloud App Security, endpoint management, and automated workflows.  
+- Deploy Windows Virtual Desktop for secure remote work.  
+- Continuously adopt new Microsoft Cloud features through the Digital Workplace Champion program.  
+
+---
+
+### 3. Continuous Innovation & Adoption
+- Shift from one-time migration to **continuous rollout of features**.  
+- Empower adoption and feedback through the Champion network.  
+- Pilot and scale new digital tools quickly across business units.  
+
+---
+
+### 4. Why This Approach Fits
+- **Minimal disruption** to flight operations and mission-critical systems.  
+- **Scalable and flexible**, supporting rapid innovation without major upfront risks.  
+- **Strong security foundation** with Microsoft’s cloud-native tools.  
+- **User-centric focus**, ensuring productivity and adoption across global employees.  
+
+## 5. High-Level Migration Schedule (18 Weeks)
+| Weeks      | Key Activities |
+|------------|----------------|
+| Weeks 1–2  | Discovery: Inventory infrastructure, tools, business needs |
+| Weeks 3–4  | Define strategy, security model, roadmap, Champion program design |
+| Weeks 5–6  | Rollout Microsoft 365 essentials: Azure AD, email, MFA, Teams |
+| Weeks 7–9  | Deploy SharePoint, OneDrive, Power BI |
+| Weeks 10–12| Launch Power Platform apps & Champions program |
+| Weeks 13–15| Security hardening, Cloud App Security, adoption campaigns |
+| Weeks 16–18| Optimization: feedback, training, feature expansion |
+| Ongoing    | Continuous innovation and monitoring |
+
+## 6. What are the main decision criteria for the chosen company?
+
+- Minimal disruption to daily operations
+- Improved user productivity and accessibility
+- Strong security and compliance (aviation/regulatory standards)
+- Scalability and agility for rapid feature deployment
+- Effective change management and adoption
+- Strong partnership with Microsoft
